@@ -425,18 +425,25 @@
     const repos = [...new Set([...document.querySelectorAll('a[data-repo]')].map(a => a.dataset.repo))];
     repos.forEach(async repo => {
       try {
-        const res = await fetch(`https://api.github.com/repos/OmgItsThecow/${repo}/releases/latest`);
+        const res = await fetch(`https://api.github.com/repos/OmgItsThecow/${repo}/releases/latest`, {
+          cache: 'no-cache'
+        });
         if (!res.ok) return;
         const data = await res.json();
         const tag = data.tag_name || '';
         const assets = data.assets || [];
+        const releasePage = data.html_url || `https://github.com/OmgItsThecow/${repo}/releases/latest`;
         document.querySelectorAll(`a[data-repo="${repo}"]`).forEach(link => {
           const re = new RegExp(link.dataset.match, 'i');
           const asset = assets.find(a => re.test(a.name));
+          const verEl = link.querySelector('.ver');
           if (asset && asset.browser_download_url) {
             link.href = asset.browser_download_url;
-            const verEl = link.querySelector('.ver');
             if (verEl && tag) verEl.textContent = `${tag} ↓`;
+          } else {
+            // Asset renamed or moved in a new release: send user to the latest release page instead of a stale/broken URL
+            link.href = releasePage;
+            if (verEl && tag) verEl.textContent = `${tag} ↗`;
           }
         });
       } catch (_) {}
