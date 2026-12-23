@@ -228,33 +228,11 @@
       text-decoration: none;
     }
     footer a:hover { text-decoration: underline; }
-    .lang-switch {
-      display: inline-flex;
-      gap: 4px;
-      margin-top: 14px;
-      padding: 4px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-    }
-    .lang-btn {
-      appearance: none;
-      cursor: pointer;
-      font: inherit;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-      background: transparent;
-      border: none;
-      border-radius: 999px;
-      padding: 4px 12px;
-      transition: all 0.15s ease;
-    }
-    .lang-btn:hover { color: var(--text); }
-    .lang-btn.active {
-      color: #061314;
-      background: var(--accent);
+    .es-sub {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.9em;
+      opacity: 0.85;
     }
   </style>
 </head>
@@ -263,11 +241,7 @@
     <header>
       <div class="badge">OmgItsThecow</div>
       <h1>Cow Music Suite</h1>
-      <p id="hero-subtitle">Choose your platform to directly download the latest version of each music app.</p>
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button class="lang-btn active" type="button" data-lang="en">EN</button>
-        <button class="lang-btn" type="button" data-lang="es">ES</button>
-      </div>
+      <p id="hero-subtitle">Choose your platform to directly download the latest version of each music app.<span class="es-sub" lang="es">Elige tu plataforma para descargar directamente la última versión de cada app musical.</span></p>
     </header>
 
     <nav class="tabs" role="tablist" aria-label="Platforms">
@@ -573,9 +547,12 @@
     </main>
 
     <section class="about" aria-labelledby="about-title">
-      <h2 id="about-title">About Cow Music Suite</h2>
+      <h2 id="about-title">About Cow Music Suite / Sobre Cow Music Suite</h2>
       <p>
         <strong>Cow Music Suite</strong> is a free, cross-platform collection of music production apps, virtual instruments, <strong>VST3</strong> plugins, and DAW remotes by <strong>OmgItsThecow</strong> for <strong>Android, Windows, Linux, macOS, and iOS</strong>.
+      </p>
+      <p lang="es">
+        <strong>Cow Music Suite</strong> es una colección gratuita y multiplataforma de apps de producción musical, instrumentos virtuales, plugins <strong>VST3</strong> y controles remotos DAW de <strong>OmgItsThecow</strong> para <strong>Android, Windows, Linux, macOS e iOS</strong>.
       </p>
       <ul>
         <li><strong>Cowssitura</strong> — Offline-first vocal pedagogy &amp; ear-training studio (Rust/Tauri, EN/ES).</li>
@@ -656,80 +633,6 @@
         });
       } catch (_) {}
     });
-
-    // Bilingual EN / ES toggle
-    const exactTranslations = [
-      ['Choose your platform to directly download the latest version of each music app.', 'Elige tu plataforma para descargar directamente la última versión de cada app musical.'],
-      ['Android app and Python WebSocket bridge for Ableton Live remote control over local Wi-Fi (Macros, FX, Clips, Mixer).', 'App de Android y bridge Python WebSocket para controlar Ableton Live por Wi-Fi local (Macros, FX, Clips, Mixer).'],
-      ['Native Android SoundFont (.sf2) drum machine and step sequencer.', 'Caja de ritmos nativa para Android basada en SoundFont (.sf2) y secuenciador de baterías.'],
-      ['Low-latency Android funk rhythm guitar sample-playback instrument with auto-strummer, muted chucks, and FX.', 'Guitarra rítmica funk sample-playback de baja latencia para Android con auto-strummer, chucks muteados y FX.'],
-      ['Eurorack modular synthesizer for Android (72 DSP modules, C++20 Oboe SIMD, BLE & USB MIDI).', 'Sintetizador modular Eurorack para Android (72 módulos DSP, C++20 Oboe SIMD, BLE y USB MIDI).'],
-      ['Low-latency Android subtractive bass synth (C++/Oboe) with ladder filter and 16-step sequencer.', 'Sintetizador de bajos sustractivo de baja latencia (C++/Oboe) para Android con filtro ladder y secuenciador de 16 pasos.'],
-      ['Native Android Wi-Fi OSC remote control for REAPER (includes OSC profile).', 'Control remoto OSC nativo por Wi-Fi para REAPER (incluye perfil OSC).'],
-      ['Harmony and modal exchange explorer for composing and practicing chord progressions.', 'Explorador de armonía e intercambio modal para componer y practicar progresiones.'],
-      ['Windows Python WebSocket bridge (.exe) connecting the CowbletonLive69 Android app to Ableton Live.', 'Bridge Python WebSocket para Windows (.exe) que conecta CowbletonLive69 con Ableton Live.'],
-      ['CowDrums desktop SoundFont (.sf2) drum machine and VST3 plugin for Windows.', 'Caja de ritmos SoundFont (.sf2) de escritorio y plugin VST3 de CowDrums para Windows.'],
-      ['Eurorack modular synthesizer desktop app and VST3 plugin for Windows.', 'Sintetizador modular Eurorack de escritorio y plugin VST3 para Windows.'],
-      ['Offline-first vocal pedagogy and ear-training studio (Rust/Tauri, EN/ES).', 'Estudio offline-first de pedagogía vocal y entrenamiento auditivo (Rust/Tauri, EN/ES).'],
-      ['Harmony and modal exchange explorer for Windows (x64).', 'Explorador de armonía e intercambio modal para Windows (x64).'],
-      ['CowDrums desktop SoundFont (.sf2) drum machine and VST3 plugin for Debian/Ubuntu Linux.', 'Caja de ritmos SoundFont (.sf2) de escritorio y plugin VST3 de CowDrums para Debian/Ubuntu Linux.'],
-      ['Harmony and modal exchange explorer for Linux (x64).', 'Explorador de armonía e intercambio modal para Linux (x64).'],
-      ['Offline-first vocal pedagogy and ear-training studio (Rust/Tauri, EN/ES) for macOS.', 'Estudio offline-first de pedagogía vocal y entrenamiento auditivo (Rust/Tauri, EN/ES) para macOS.'],
-      ['CowDrums for iOS (SwiftUI & AVAudioEngine).', 'CowDrums para iOS (SwiftUI y AVAudioEngine).'],
-      ['Native iOS Eurorack modular synthesizer (SwiftUI + AVAudioEngine + CoreMIDI).', 'Sintetizador modular Eurorack nativo para iOS (SwiftUI + AVAudioEngine + CoreMIDI).'],
-      ['Harmony and modal exchange explorer for iOS (unsigned IPA).', 'Explorador de armonía e intercambio modal para iOS (IPA sin firmar).'],
-      ['Download APK', 'Descargar APK'],
-      ['Windows Bridge (.exe)', 'Bridge Windows (.exe)'],
-      ['AbletonNote.ReaperOSC Profile', 'Perfil AbletonNote.ReaperOSC'],
-      ['Download Package (.msi)', 'Descargar paquete (.msi)'],
-      ['Download Package (.deb)', 'Descargar paquete (.deb)'],
-      ['Download Installer (.exe)', 'Descargar instalador (.exe)'],
-      ['VST3 Plugin (.zip)', 'Plugin VST3 (.zip)'],
-      ['Download AppImage', 'Descargar AppImage'],
-      ['Download Archive (.tar.gz)', 'Descargar archivo (.tar.gz)'],
-      ['Download for macOS (.dmg)', 'Descargar para macOS (.dmg)'],
-      ['Download App (.app.tar.gz)', 'Descargar app (.app.tar.gz)'],
-      ['Download IPA', 'Descargar IPA'],
-      ['Download IPA (unsigned)', 'Descargar IPA (sin firmar)'],
-      ['About Cow Music Suite', 'Sobre Cow Music Suite']
-    ];
-
-    const aboutHtml = {
-      en: `<strong>Cow Music Suite</strong> is a free, cross-platform collection of music production apps, virtual instruments, <strong>VST3</strong> plugins, and DAW remotes by <strong>OmgItsThecow</strong> for <strong>Android, Windows, Linux, macOS, and iOS</strong>.`,
-      es: `<strong>Cow Music Suite</strong> es una colección gratuita y multiplataforma de apps de producción musical, instrumentos virtuales, plugins <strong>VST3</strong> y controles remotos DAW de <strong>OmgItsThecow</strong> para <strong>Android, Windows, Linux, macOS e iOS</strong>.`
-    };
-
-    const footerHtml = {
-      en: `Direct downloads from the latest releases at <a href="https://github.com/OmgItsThecow" target="_blank" rel="noopener">github.com/OmgItsThecow</a>`,
-      es: `Descargas directas de la última versión en <a href="https://github.com/OmgItsThecow" target="_blank" rel="noopener">github.com/OmgItsThecow</a>`
-    };
-
-    const langButtons = document.querySelectorAll('.lang-btn');
-    function setLanguage(lang) {
-      document.documentElement.lang = lang;
-      langButtons.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
-      const nav = document.querySelector('.tabs');
-      if (nav) nav.setAttribute('aria-label', lang === 'es' ? 'Plataformas' : 'Platforms');
-
-      const map = new Map(exactTranslations.map(([en, es]) => lang === 'es' ? [en, es] : [es, en]));
-      document.querySelectorAll('#hero-subtitle, .card p, a.btn span:first-child, #about-title').forEach(el => {
-        const key = el.textContent.trim();
-        if (map.has(key)) el.textContent = map.get(key);
-      });
-
-      const aboutP = document.querySelector('.about p');
-      if (aboutP) aboutP.innerHTML = aboutHtml[lang];
-      const footerEl = document.querySelector('footer');
-      if (footerEl) footerEl.innerHTML = footerHtml[lang];
-
-      try { localStorage.setItem('cms-lang', lang); } catch (_) {}
-    }
-
-    langButtons.forEach(btn => btn.addEventListener('click', () => setLanguage(btn.dataset.lang)));
-    let savedLang = null;
-    try { savedLang = localStorage.getItem('cms-lang'); } catch (_) {}
-    const defaultLang = savedLang || ((navigator.language || '').toLowerCase().startsWith('es') ? 'es' : 'en');
-    setLanguage(defaultLang);
   </script>
 </body>
 </html>
