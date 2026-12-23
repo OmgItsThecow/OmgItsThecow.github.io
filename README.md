@@ -1,3 +1,5 @@
+[English](README.md) | [Español](README.es.md)
+
 # Cow Music Suite — Landing Page
 
 Landing page and direct download hub for the **Cow Music Suite**, hosted via GitHub Pages at [omgitsthecow.github.io](https://omgitsthecow.github.io).
