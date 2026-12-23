@@ -477,9 +477,25 @@
       });
     }
 
+    function detectPlatform() {
+      const uaDataPlatform = (navigator.userAgentData && navigator.userAgentData.platform) || '';
+      const ua = navigator.userAgent || '';
+      const platform = navigator.platform || '';
+      const combined = `${uaDataPlatform} ${platform} ${ua}`.toLowerCase();
+
+      if (/android/.test(combined)) return 'android';
+      if (/iphone|ipad|ipod/.test(combined) || (/mac/.test(combined) && navigator.maxTouchPoints > 1)) return 'ios';
+      if (/win/.test(combined)) return 'windows';
+      if (/mac/.test(combined)) return 'macos';
+      if (/linux|x11|cros/.test(combined)) return 'linux';
+      return 'android';
+    }
+
     buttons.forEach(btn => {
       btn.addEventListener('click', () => activateTab(btn.dataset.tab));
     });
+
+    activateTab(detectPlatform());
 
     // Refresh direct download links and versions automatically from GitHub Releases API
     const repos = [...new Set([...document.querySelectorAll('a[data-repo]')].map(a => a.dataset.repo))];
