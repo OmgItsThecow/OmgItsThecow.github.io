@@ -3,7 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cow Music Suite — OmgItsThecow</title>
+  <title>Cow Music Suite — Sintetizadores, Caja de Ritmos y Herramientas Musicales | OmgItsThecow</title>
+  <meta name="description" content="Cow Music Suite de OmgItsThecow: colección gratuita de apps y plugins musicales para Android, Windows, Linux, macOS e iOS. Incluye Cowssitura, Spellchord, CowRack (Eurorack VST3), CowDrums (.sf2 VST3), CowSynthBass, CowFunkGuitar, CowbletonLive69 y ReaperNote." />
+  <meta name="keywords" content="Cow Music Suite, OmgItsThecow, Cowssitura, Spellchord, CowRack, CowDrums, CowSynthBass, CowFunkGuitar, CowbletonLive69, ReaperNote, sintetizador modular, Eurorack, VST3, caja de ritmos, SoundFont, sf2, pedagogía vocal, entrenamiento auditivo, armonía musical, Ableton Live, REAPER OSC, audio Android, música open source" />
+  <meta name="author" content="OmgItsThecow" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://omgitsthecow.github.io/" />
+  <meta property="og:title" content="Cow Music Suite — OmgItsThecow" />
+  <meta property="og:description" content="Descarga directa de apps y plugins VST3 de producción musical, síntesis modular Eurorack, baterías SoundFont, educación vocal y control remoto DAW para Android, Windows, Linux, macOS e iOS." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://omgitsthecow.github.io/" />
+  <meta property="og:site_name" content="Cow Music Suite" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Cow Music Suite — OmgItsThecow" />
+  <meta name="twitter:description" content="Suite de herramientas musicales multiplataforma: sintetizadores, cajas de ritmos VST3, entrenamiento vocal y control remoto para Ableton Live y REAPER." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Cow Music Suite",
+    "url": "https://omgitsthecow.github.io/",
+    "author": {
+      "@type": "Person",
+      "name": "OmgItsThecow",
+      "url": "https://github.com/OmgItsThecow"
+    },
+    "description": "Suite de aplicaciones y plugins de producción musical multiplataforma: sintetizador modular Eurorack (CowRack), caja de ritmos SoundFont (CowDrums), estudio de pedagogía vocal y entrenamiento auditivo (Cowssitura), explorador de armonía e intercambio modal (Spellchord), bajo sustractivo (CowSynthBass), guitarra funk (CowFunkGuitar) y control remoto para Ableton Live y REAPER.",
+    "inLanguage": ["es", "en"]
+  }
+  </script>
   <style>
     :root {
       --bg: #0b0e14;
@@ -164,6 +193,30 @@
       color: var(--sky);
       white-space: nowrap;
     }
+    .about {
+      margin-top: 44px;
+      padding: 24px 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .about h2 {
+      color: var(--text);
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .about p { margin-bottom: 12px; }
+    .about ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 6px 20px;
+      padding-left: 18px;
+      margin-bottom: 4px;
+    }
+    .about li strong { color: var(--text); }
     footer {
       text-align: center;
       margin-top: 48px;
@@ -198,16 +251,16 @@
       <section class="card">
         <div>
           <h2>CowbletonLive69 <span class="tag">Ableton Remote</span></h2>
-          <p>App nativa de Android y bridge para Windows (.exe) para controlar Macros, FX, Clips y Mixer de Ableton Live por Wi-Fi local.</p>
+          <p>App nativa de Android y bridge Python WebSocket para Windows (.exe) para controlar Macros, FX, Clips y Mixer de Ableton Live por Wi-Fi local.</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="Cowbleton-Live-69" data-match="\.apk$" href="https://github.com/OmgItsThecow/Cowbleton-Live-69/releases/latest">
+          <a class="btn" data-repo="Cowbleton-Live-69" data-match="\.apk$" href="https://github.com/OmgItsThecow/Cowbleton-Live-69/releases/download/v0.1.26/CowbletonLive69-v0.1.26.apk">
             <span>Descargar APK</span>
-            <span class="ver">Repo / Latest ↗</span>
+            <span class="ver">v0.1.26 ↓</span>
           </a>
-          <a class="btn" data-repo="Cowbleton-Live-69" data-match="\.exe$" href="https://github.com/OmgItsThecow/Cowbleton-Live-69/releases/latest">
+          <a class="btn" data-repo="Cowbleton-Live-69" data-match="\.exe$" href="https://github.com/OmgItsThecow/Cowbleton-Live-69/releases/download/v0.1.26/CowbletonBridge.exe">
             <span>Bridge Windows (.exe)</span>
-            <span class="ver">Repo / Latest ↗</span>
+            <span class="ver">v0.1.26 ↓</span>
           </a>
         </div>
       </section>
@@ -215,12 +268,12 @@
       <section class="card">
         <div>
           <h2>CowDrums <span class="tag">Drum Machine</span></h2>
-          <p>Caja de ritmos y secuenciador de baterías para crear beats y patrones en tu teléfono.</p>
+          <p>Caja de ritmos nativa para Android basada en SoundFont (.sf2) y secuenciador de baterías.</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="CowDrums" data-match=".apk" href="https://github.com/OmgItsThecow/CowDrums/releases/download/v1.1.39/CowDrums-v1.1.39.apk">
+          <a class="btn" data-repo="CowDrums" data-match="\.apk$" href="https://github.com/OmgItsThecow/CowDrums/releases/download/v1.1.40/CowDrums-v1.1.40.apk">
             <span>Descargar APK</span>
-            <span class="ver">v1.1.39 ↓</span>
+            <span class="ver">v1.1.40 ↓</span>
           </a>
         </div>
       </section>
@@ -228,12 +281,12 @@
       <section class="card">
         <div>
           <h2>CowFunkGuitar <span class="tag">Funk Guitar</span></h2>
-          <p>Guitarra rítmica funk de baja latencia (Oboe C++) con acordes en las 4 cuerdas agudas, auto-strummer de semicorcheas, chucks muteados y FX (auto-wah, compresor, chorus).</p>
+          <p>Instrumento de guitarra rítmica funk de baja latencia (sample-playback) para Android con acordes en las 4 cuerdas agudas, auto-strummer, chucks muteados y FX.</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="CowFunkGuitar" data-match="\.apk$" href="https://github.com/OmgItsThecow/CowFunkGuitar/releases/latest">
+          <a class="btn" data-repo="CowFunkGuitar" data-match="\.apk$" href="https://github.com/OmgItsThecow/CowFunkGuitar/releases/download/v1.0.4/CowFunkGuitar-v1.0.4.apk">
             <span>Descargar APK</span>
-            <span class="ver">Repo / Latest ↗</span>
+            <span class="ver">v1.0.4 ↓</span>
           </a>
         </div>
       </section>
@@ -241,12 +294,12 @@
       <section class="card">
         <div>
           <h2>CowRack <span class="tag">Modular Synth</span></h2>
-          <p>Sintetizador modular estilo Eurorack con módulos interconectables, secuenciadores, efectos y soporte MIDI.</p>
+          <p>Sintetizador modular Eurorack para Android (72 módulos DSP, C++20 Oboe SIMD, BLE y USB MIDI).</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="CowRack" data-match=".apk" href="https://github.com/OmgItsThecow/CowRack/releases/download/v2.0.39/CowRack-Modular-Synth-v2.0.39.apk">
+          <a class="btn" data-repo="CowRack" data-match="\.apk$" href="https://github.com/OmgItsThecow/CowRack/releases/download/v2.0.56/CowRack-Modular-Synth-v2.0.56.apk">
             <span>Descargar APK</span>
-            <span class="ver">v2.0.39 ↓</span>
+            <span class="ver">v2.0.56 ↓</span>
           </a>
         </div>
       </section>
@@ -254,12 +307,12 @@
       <section class="card">
         <div>
           <h2>CowSynthBass <span class="tag">Bass Synth</span></h2>
-          <p>Sintetizador de bajos sustractivo de baja latencia (C++/Oboe) con filtro ladder, secuenciador de 16 pasos y ritmos funk ajustables.</p>
+          <p>Sintetizador de bajos sustractivo de baja latencia (C++/Oboe) para Android con filtro ladder, secuenciador de 16 pasos y ritmos funk ajustables.</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="CowSynthBass" data-match="\.apk$" href="https://github.com/OmgItsThecow/CowSynthBass/releases/download/v1.0.1/CowSynthBass-v1.0.1.apk">
+          <a class="btn" data-repo="CowSynthBass" data-match="\.apk$" href="https://github.com/OmgItsThecow/CowSynthBass/releases/download/v2.2.0/CowSynthBass-v2.2.0.apk">
             <span>Descargar APK</span>
-            <span class="ver">v1.0.1 ↓</span>
+            <span class="ver">v2.2.0 ↓</span>
           </a>
         </div>
       </section>
@@ -267,14 +320,14 @@
       <section class="card">
         <div>
           <h2>ReaperNote <span class="tag">REAPER Tool</span></h2>
-          <p>Control y notas complementarias para el flujo de trabajo con REAPER (incluye perfil OSC).</p>
+          <p>Control remoto OSC nativo para Android por Wi-Fi para REAPER (incluye perfil OSC).</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="ReaperNote" data-match=".apk" href="https://github.com/OmgItsThecow/ReaperNote/releases/download/v1.0.0/ReaperNote-v1.0.0-debug.apk">
+          <a class="btn" data-repo="ReaperNote" data-match="\.apk$" href="https://github.com/OmgItsThecow/ReaperNote/releases/download/v1.0.0/ReaperNote-v1.0.0-debug.apk">
             <span>Descargar APK</span>
             <span class="ver">v1.0.0 ↓</span>
           </a>
-          <a class="btn" data-repo="ReaperNote" data-match=".ReaperOSC" href="https://github.com/OmgItsThecow/ReaperNote/releases/download/v1.0.0/AbletonNote.ReaperOSC">
+          <a class="btn" data-repo="ReaperNote" data-match="\.ReaperOSC$" href="https://github.com/OmgItsThecow/ReaperNote/releases/download/v1.0.0/AbletonNote.ReaperOSC">
             <span>Perfil AbletonNote.ReaperOSC</span>
             <span class="ver">v1.0.0 ↓</span>
           </a>
@@ -284,12 +337,12 @@
       <section class="card">
         <div>
           <h2>Spellchord <span class="tag">Chords</span></h2>
-          <p>Herramienta enfocada en acordes y exploración armónica para componer y practicar progresiones.</p>
+          <p>Explorador de armonía, acordes e intercambio modal para componer y practicar progresiones.</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="Spellchord" data-match=".apk" href="https://github.com/OmgItsThecow/Spellchord/releases/download/v1.0.80/Spellchord-Android.apk">
+          <a class="btn" data-repo="Spellchord" data-match="\.apk$" href="https://github.com/OmgItsThecow/Spellchord/releases/download/v1.0.81/Spellchord-Android.apk">
             <span>Descargar APK</span>
-            <span class="ver">v1.0.80 ↓</span>
+            <span class="ver">v1.0.81 ↓</span>
           </a>
         </div>
       </section>
@@ -297,6 +350,19 @@
 
     <!-- WINDOWS -->
     <main id="panel-windows" class="panel" role="tabpanel">
+      <section class="card">
+        <div>
+          <h2>CowbletonLive69 <span class="tag">Ableton Bridge</span></h2>
+          <p>Bridge Python WebSocket para Windows (.exe) que conecta la app Android CowbletonLive69 con Ableton Live por Wi-Fi local.</p>
+        </div>
+        <div class="links">
+          <a class="btn" data-repo="Cowbleton-Live-69" data-match="\.exe$" href="https://github.com/OmgItsThecow/Cowbleton-Live-69/releases/download/v0.1.26/CowbletonBridge.exe">
+            <span>Bridge Windows (.exe)</span>
+            <span class="ver">v0.1.26 ↓</span>
+          </a>
+        </div>
+      </section>
+
       <section class="card">
         <div>
           <h2>CowDrums <span class="tag">Drum Machine</span></h2>
@@ -317,20 +383,20 @@
       <section class="card">
         <div>
           <h2>CowRack <span class="tag">Modular Synth</span></h2>
-          <p>Sintetizador modular estilo Eurorack para escritorio Windows.</p>
+          <p>Sintetizador modular estilo Eurorack para escritorio Windows y plugin VST3.</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="CowRack" data-match="Windows.*\.exe$" href="https://github.com/OmgItsThecow/CowRack/releases/download/v2.0.39/CowRack-Modular-Synth-Windows-v2.0.39.exe">
+          <a class="btn" data-repo="CowRack" data-match="Windows.*\.exe$" href="https://github.com/OmgItsThecow/CowRack/releases/download/v2.0.56/CowRack-Modular-Synth-Windows-v2.0.56.exe">
             <span>Descargar instalador (.exe)</span>
-            <span class="ver">v2.0.39 ↓</span>
+            <span class="ver">v2.0.56 ↓</span>
           </a>
-          <a class="btn" data-repo="CowRack" data-match="Windows.*\.msi$" href="https://github.com/OmgItsThecow/CowRack/releases/download/v2.0.39/CowRack-Modular-Synth-Windows-v2.0.39.msi">
+          <a class="btn" data-repo="CowRack" data-match="Windows.*\.msi$" href="https://github.com/OmgItsThecow/CowRack/releases/download/v2.0.56/CowRack-Modular-Synth-Windows-v2.0.56.msi">
             <span>Descargar paquete (.msi)</span>
-            <span class="ver">v2.0.39 ↓</span>
+            <span class="ver">v2.0.56 ↓</span>
           </a>
-          <a class="btn" data-repo="CowRack" data-match="VST3-Windows.*\.zip$" href="https://github.com/OmgItsThecow/CowRack/releases/download/v2.0.39/CowRack-Modular-Synth-VST3-Windows-v2.0.39.zip">
+          <a class="btn" data-repo="CowRack" data-match="VST3-Windows.*\.zip$" href="https://github.com/OmgItsThecow/CowRack/releases/download/v2.0.56/CowRack-Modular-Synth-VST3-Windows-v2.0.56.zip">
             <span>Plugin VST3 (.zip)</span>
-            <span class="ver">v2.0.39 ↓</span>
+            <span class="ver">v2.0.56 ↓</span>
           </a>
         </div>
       </section>
@@ -338,12 +404,12 @@
       <section class="card">
         <div>
           <h2>Cowssitura <span class="tag">Vocal Trainer</span></h2>
-          <p>Software profesional de educación vocal y entrenamiento auditivo / afinación.</p>
+          <p>Estudio offline-first de pedagogía vocal y entrenamiento auditivo (Rust/Tauri, EN/ES).</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="Cowssitura" data-match="x64-setup\.exe$" href="https://github.com/OmgItsThecow/Cowssitura/releases/download/v1.1.0/Cowssitura_1.1.0_x64-setup.exe">
+          <a class="btn" data-repo="Cowssitura" data-match="x64-setup\.exe$" href="https://github.com/OmgItsThecow/Cowssitura/releases/download/v1.1.1/Cowssitura_1.1.0_x64-setup.exe">
             <span>Descargar instalador (.exe)</span>
-            <span class="ver">v1.1.0 ↓</span>
+            <span class="ver">v1.1.1 ↓</span>
           </a>
         </div>
       </section>
@@ -351,12 +417,12 @@
       <section class="card">
         <div>
           <h2>Spellchord <span class="tag">Chords</span></h2>
-          <p>Aplicación de acordes y progresiones armónicas para Windows (x64).</p>
+          <p>Explorador de armonía e intercambio modal para Windows (x64).</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="Spellchord" data-match="Setup.*\.exe$" href="https://github.com/OmgItsThecow/Spellchord/releases/download/v1.0.80/Spellchord-Setup-x64.exe">
+          <a class="btn" data-repo="Spellchord" data-match="Setup.*\.exe$" href="https://github.com/OmgItsThecow/Spellchord/releases/download/v1.0.81/Spellchord-Setup-x64.exe">
             <span>Descargar instalador (.exe)</span>
-            <span class="ver">v1.0.80 ↓</span>
+            <span class="ver">v1.0.81 ↓</span>
           </a>
         </div>
       </section>
@@ -384,16 +450,16 @@
       <section class="card">
         <div>
           <h2>Cowssitura <span class="tag">Vocal Trainer</span></h2>
-          <p>Software profesional de educación vocal y entrenamiento auditivo / afinación.</p>
+          <p>Estudio offline-first de pedagogía vocal y entrenamiento auditivo (Rust/Tauri, EN/ES).</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="Cowssitura" data-match="amd64\.deb$" href="https://github.com/OmgItsThecow/Cowssitura/releases/download/v1.1.0/Cowssitura_1.1.0_amd64.deb">
+          <a class="btn" data-repo="Cowssitura" data-match="amd64\.deb$" href="https://github.com/OmgItsThecow/Cowssitura/releases/download/v1.1.1/Cowssitura_1.1.0_amd64.deb">
             <span>Descargar paquete (.deb)</span>
-            <span class="ver">v1.1.0 ↓</span>
+            <span class="ver">v1.1.1 ↓</span>
           </a>
-          <a class="btn" data-repo="Cowssitura" data-match="amd64\.AppImage$" href="https://github.com/OmgItsThecow/Cowssitura/releases/download/v1.1.0/Cowssitura_1.1.0_amd64.AppImage">
+          <a class="btn" data-repo="Cowssitura" data-match="amd64\.AppImage$" href="https://github.com/OmgItsThecow/Cowssitura/releases/download/v1.1.1/Cowssitura_1.1.0_amd64.AppImage">
             <span>Descargar AppImage</span>
-            <span class="ver">v1.1.0 ↓</span>
+            <span class="ver">v1.1.1 ↓</span>
           </a>
         </div>
       </section>
@@ -401,12 +467,12 @@
       <section class="card">
         <div>
           <h2>Spellchord <span class="tag">Chords</span></h2>
-          <p>Aplicación de acordes y progresiones armónicas para Linux (x64).</p>
+          <p>Explorador de armonía e intercambio modal para Linux (x64).</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="Spellchord" data-match="Linux.*\.tar\.gz$" href="https://github.com/OmgItsThecow/Spellchord/releases/download/v1.0.80/Spellchord-Linux-x64.tar.gz">
+          <a class="btn" data-repo="Spellchord" data-match="Linux.*\.tar\.gz$" href="https://github.com/OmgItsThecow/Spellchord/releases/download/v1.0.81/Spellchord-Linux-x64.tar.gz">
             <span>Descargar archivo (.tar.gz)</span>
-            <span class="ver">v1.0.80 ↓</span>
+            <span class="ver">v1.0.81 ↓</span>
           </a>
         </div>
       </section>
@@ -417,11 +483,15 @@
       <section class="card">
         <div>
           <h2>Cowssitura <span class="tag">Vocal Trainer</span></h2>
-          <p>Software profesional de educación vocal y entrenamiento auditivo / afinación para macOS.</p>
+          <p>Estudio offline-first de pedagogía vocal y entrenamiento auditivo (Rust/Tauri, EN/ES) para macOS.</p>
         </div>
         <div class="links">
           <a class="btn" data-repo="Cowssitura" data-match="\.dmg$" href="https://github.com/OmgItsThecow/Cowssitura/releases/download/v1.1.1/Cowssitura_1.1.0_aarch64.dmg">
             <span>Descargar para macOS (.dmg)</span>
+            <span class="ver">v1.1.1 ↓</span>
+          </a>
+          <a class="btn" data-repo="Cowssitura" data-match="aarch64\.app\.tar\.gz$" href="https://github.com/OmgItsThecow/Cowssitura/releases/download/v1.1.1/Cowssitura_aarch64.app.tar.gz">
+            <span>Descargar app (.app.tar.gz)</span>
             <span class="ver">v1.1.1 ↓</span>
           </a>
         </div>
@@ -433,7 +503,7 @@
       <section class="card">
         <div>
           <h2>CowDrums <span class="tag">Drum Machine</span></h2>
-          <p>Caja de ritmos y secuenciador de baterías para iPhone y iPad.</p>
+          <p>CowDrums para iOS (SwiftUI y AVAudioEngine).</p>
         </div>
         <div class="links">
           <a class="btn" data-repo="CowDrums-iOS" data-match="\.ipa$" href="https://github.com/OmgItsThecow/CowDrums-iOS/releases/download/v1.0.5/CowDrums-v1.0.5.ipa">
@@ -445,17 +515,47 @@
 
       <section class="card">
         <div>
-          <h2>Spellchord <span class="tag">Chords</span></h2>
-          <p>Herramienta de acordes y exploración armónica para iOS (IPA sin firmar).</p>
+          <h2>CowRack <span class="tag">Modular Synth</span></h2>
+          <p>Sintetizador modular Eurorack nativo para iOS (SwiftUI + AVAudioEngine + CoreMIDI).</p>
         </div>
         <div class="links">
-          <a class="btn" data-repo="Spellchord" data-match="\.ipa$" href="https://github.com/OmgItsThecow/Spellchord/releases/download/v1.0.80/Spellchord-iOS-unsigned.ipa">
+          <a class="btn" data-repo="CowRack-iOS" data-match="\.ipa$" href="https://github.com/OmgItsThecow/CowRack-iOS/releases/download/v1.0.3/CowRack-v1.0.3.ipa">
+            <span>Descargar IPA</span>
+            <span class="ver">v1.0.3 ↓</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="card">
+        <div>
+          <h2>Spellchord <span class="tag">Chords</span></h2>
+          <p>Explorador de armonía e intercambio modal para iOS (IPA sin firmar).</p>
+        </div>
+        <div class="links">
+          <a class="btn" data-repo="Spellchord" data-match="\.ipa$" href="https://github.com/OmgItsThecow/Spellchord/releases/download/v1.0.81/Spellchord-iOS-unsigned.ipa">
             <span>Descargar IPA (sin firmar)</span>
-            <span class="ver">v1.0.80 ↓</span>
+            <span class="ver">v1.0.81 ↓</span>
           </a>
         </div>
       </section>
     </main>
+
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">Sobre Cow Music Suite</h2>
+      <p>
+        <strong>Cow Music Suite</strong> es una colección independiente de aplicaciones de audio, instrumentos virtuales, plugins <strong>VST3</strong> y herramientas de control remoto DAW desarrollada por <strong>OmgItsThecow</strong>. Todas las utilidades están diseñadas para ofrecer baja latencia, funcionamiento offline-first y descargas directas para <strong>Android, Windows, Linux, macOS e iOS</strong>.
+      </p>
+      <ul>
+        <li><strong>Cowssitura</strong> — Estudio de pedagogía vocal y entrenamiento auditivo (Rust/Tauri, EN/ES).</li>
+        <li><strong>Spellchord</strong> — Explorador de armonía, acordes e intercambio modal.</li>
+        <li><strong>CowRack &amp; CowRack-iOS</strong> — Sintetizador modular Eurorack (72 módulos DSP, C++20 Oboe SIMD, BLE/USB MIDI, VST3 e iOS CoreMIDI).</li>
+        <li><strong>CowDrums</strong> — Caja de ritmos basada en SoundFont (<code>.sf2</code>) para Android, escritorio (Windows/Linux), iOS y VST3.</li>
+        <li><strong>CowSynthBass</strong> — Sintetizador de bajos sustractivo de baja latencia para Android.</li>
+        <li><strong>CowFunkGuitar</strong> — Guitarra rítmica funk sample-playback de baja latencia para Android.</li>
+        <li><strong>Cowbleton-Live-69</strong> — App Android y bridge Python WebSocket para controlar Ableton Live.</li>
+        <li><strong>ReaperNote</strong> — Control remoto OSC nativo por Wi-Fi para REAPER.</li>
+      </ul>
+    </section>
 
     <footer>
       Descargas directas de la última versión en <a href="https://github.com/OmgItsThecow" target="_blank" rel="noopener">github.com/OmgItsThecow</a>
