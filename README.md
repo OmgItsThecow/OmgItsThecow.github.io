@@ -36,3 +36,4 @@ Each download button in `index.html` uses `data-repo` and `data-match` attribute
 
 - Live site: [https://omgitsthecow.github.io](https://omgitsthecow.github.io)
 - GitHub organization / profile: [https://github.com/OmgItsThecow](https://github.com/OmgItsThecow)
+- YouTube: [https://youtube.com/@basstardstar8114](https://youtube.com/@basstardstar8114)

@@ -36,3 +36,4 @@ Cada botón de descarga en `index.html` utiliza los atributos `data-repo` y `dat
 
 - Sitio en vivo: [https://omgitsthecow.github.io](https://omgitsthecow.github.io)
 - Organización / perfil de GitHub: [https://github.com/OmgItsThecow](https://github.com/OmgItsThecow)
+- YouTube: [https://youtube.com/@basstardstar8114](https://youtube.com/@basstardstar8114)
