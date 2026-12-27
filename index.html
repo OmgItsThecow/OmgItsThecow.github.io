@@ -90,6 +90,25 @@
       margin: 0 auto;
       font-size: 1.02rem;
     }
+    .guide-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 16px;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--amber);
+      background: rgba(251, 191, 36, 0.1);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .guide-link:hover {
+      background: rgba(251, 191, 36, 0.18);
+      border-color: var(--amber);
+    }
     .tabs {
       display: flex;
       flex-wrap: wrap;
@@ -245,6 +264,7 @@
       <div class="badge">OmgItsThecow</div>
       <h1>Cow Music Suite</h1>
       <p id="hero-subtitle">Choose your platform to directly download the latest version of each music app.<span class="es-sub" lang="es">Elige tu plataforma para descargar directamente la última versión de cada app musical.</span></p>
+      <a class="guide-link" href="songwriting.html">Songwriting Field Guide: 40 Ways to Start a Song →</a>
     </header>
 
     <nav class="tabs" role="tablist" aria-label="Platforms">
