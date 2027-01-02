@@ -12,11 +12,11 @@ Un sitio estático de un solo archivo (`index.html`) sin proceso de compilación
 
 | Plataforma | Aplicaciones |
 | --- | --- |
-| **Android** | CowbletonLive69 (`.apk` + `CowbletonBridge.exe`), CowDrums (`.apk`), CowFunkGuitar (`.apk`), CowRack (`.apk`), CowSynthBass (`.apk`), ReaperNote (`.apk` + `.ReaperOSC`), Spellchord (`.apk`) |
-| **Windows** | CowDrums (`.msi` + VST3 `.zip`), CowRack (`.exe` + `.msi` + VST3 `.zip`), Cowssitura (`x64-setup.exe`), Spellchord (`Setup-x64.exe`) |
-| **Linux** | CowDrums (`.deb` + VST3 `.zip`), Cowssitura (`amd64.deb` + `amd64.AppImage`), Spellchord (`Linux-x64.tar.gz`) |
+| **Android** | CowbletonLive69 (`.apk` + `CowbletonBridge.exe`), CowDrums (`.apk`), CowFunkGuitar (`.apk`), CowRack (`.apk`), CowSynthBass (`.apk`), ReaperNote (`.apk` + `.ReaperOSC`), CowChord (`.apk`) |
+| **Windows** | CowDrums (`.msi` + VST3 `.zip`), CowRack (`.exe` + `.msi` + VST3 `.zip`), Cowssitura (`x64-setup.exe`), CowChord (`Setup-x64.exe`) |
+| **Linux** | CowDrums (`.deb` + VST3 `.zip`), Cowssitura (`amd64.deb` + `amd64.AppImage`), CowChord (`Linux-x64.tar.gz`) |
 | **macOS** | Cowssitura (`.dmg`) |
-| **iOS** | CowDrums (`.ipa`), Spellchord (`unsigned.ipa`) |
+| **iOS** | CowDrums (`.ipa`), CowChord (`unsigned.ipa`) |
 
 Las tarjetas de aplicaciones están ordenadas alfabéticamente dentro de cada pestaña de plataforma.
 
